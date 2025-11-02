@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Position {
-    private Long id;
+    private long id;
     private String name;
     private String abbreviation;
     private String category;

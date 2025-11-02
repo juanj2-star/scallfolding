@@ -14,14 +14,14 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Training {
-    private Long id;
-    private Long teamId;
+    private long id;
+    private Team team;
     private LocalDateTime sessionDate;
-    private Integer durationMinutes;
+    private int durationMinutes;
     private String location;
     private String trainingType;
     private String focus;
-    private List<Long> playerIds;
-    private Long coachId;
+    private List<Player> players;
+    private Coach coach;
     private String notes;
 }

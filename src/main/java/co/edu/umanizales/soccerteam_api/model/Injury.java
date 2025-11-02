@@ -13,8 +13,8 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Injury {
-    private Long id;
-    private Long playerId;
+    private long id;
+    private Player player;
     private String injuryType;
     private String bodyPart;
     private String severity;

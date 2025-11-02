@@ -4,6 +4,8 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 /**
  * Represents a soccer stadium.
  */
@@ -11,13 +13,13 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Stadium {
-    private Long id;
+    private long id;
     private String name;
     private String city;
     private String country;
-    private Integer capacity;
-    private Integer yearBuilt;
+    private int capacity;
+    private int yearBuilt;
     private String surfaceType;
-    private Boolean hasRoof;
-    private Long homeTeamId;
+    private boolean hasRoof;
+    private List<Team> teams;
 }

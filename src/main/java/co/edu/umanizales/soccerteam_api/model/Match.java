@@ -13,14 +13,14 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Match {
-    private Long id;
-    private Long homeTeamId;
-    private Long awayTeamId;
+    private long id;
+    private Team homeTeam;
+    private Team awayTeam;
     private LocalDateTime matchDate;
-    private String stadium;
-    private Integer homeScore;
-    private Integer awayScore;
+    private Stadium stadium;
+    private int homeScore;
+    private int awayScore;
     private String status;
     private String referee;
-    private Integer attendance;
+    private int attendance;
 }

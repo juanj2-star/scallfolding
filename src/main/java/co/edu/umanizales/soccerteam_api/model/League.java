@@ -13,11 +13,11 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 public class League {
-    private Long id;
+    private long id;
     private String name;
     private String country;
     private String division;
-    private Integer numberOfTeams;
+    private int numberOfTeams;
     private String season;
-    private List<Long> teamIds;
+    private List<Team> teams;
 }

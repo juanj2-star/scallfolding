@@ -13,15 +13,15 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Player {
-    private Long id;
+    private long id;
     private String firstName;
     private String lastName;
     private LocalDate birthDate;
     private String nationality;
-    private String position;
-    private Integer jerseyNumber;
-    private Double height;
-    private Double weight;
+    private Position position;
+    private int jerseyNumber;
+    private double height;
+    private double weight;
     private String preferredFoot;
-    private Long teamId;
+    private Team team;
 }

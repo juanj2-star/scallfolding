@@ -1,0 +1,149 @@
+@startuml Soccer Team Management - Class Diagram
+
+' Estilos
+skinparam classAttributeIconSize 0
+skinparam classFontStyle bold
+skinparam classBackgroundColor #F9F9F9
+skinparam classBorderColor #555555
+skinparam classArrowColor #555555
+skinparam classFontColor #333333
+
+' Definición de clases
+class Team {
+  - id: Long
+  - name: String
+  - city: String
+  - country: String
+  - foundedDate: LocalDate
+  + addPlayer(Player)
+  + removePlayer(Player)
+  + addContract(Contract)
+  + addTraining(Training)
+  + addLeague(League)
+  + removeLeague(League)
+}
+
+class Player {
+  - id: Long
+  - firstName: String
+  - lastName: String
+  - birthDate: LocalDate
+  - nationality: String
+  - jerseyNumber: Integer
+  - height: Double
+  - weight: Double
+  - preferredFoot: String
+  + setTeam(Team)
+  + addInjury(Injury)
+}
+
+class Coach {
+  - id: Long
+  - firstName: String
+  - lastName: String
+  - birthDate: LocalDate
+  - nationality: String
+  - licenseType: String
+  - yearsOfExperience: Integer
+  - hireDate: LocalDate
+  + setTeam(Team)
+  + addTraining(Training)
+}
+
+class Position {
+  - id: Long
+  - name: String
+  - abbreviation: String
+  - category: String
+  - description: String
+}
+
+class Contract {
+  - id: Long
+  - startDate: LocalDate
+  - endDate: LocalDate
+  - salary: BigDecimal
+  - contractType: String
+  - releaseClause: BigDecimal
+  - isActive: Boolean
+}
+
+class Injury {
+  - id: Long
+  - description: String
+  - injuryDate: LocalDate
+  - recoveryDate: LocalDate
+  - severity: String
+  - treatment: String
+  - isRecovered: Boolean
+}
+
+class League {
+  - id: Long
+  - name: String
+  - country: String
+  - division: String
+  - numberOfTeams: Integer
+  - season: String
+}
+
+class Match {
+  - id: Long
+  - matchDate: LocalDateTime
+  - homeScore: Integer
+  - awayScore: Integer
+  - status: String
+  - referee: String
+  - attendance: Integer
+}
+
+class Stadium {
+  - id: Long
+  - name: String
+  - city: String
+  - country: String
+  - capacity: Integer
+  - yearBuilt: Integer
+  - surfaceType: String
+  - hasRoof: Boolean
+}
+
+class Training {
+  - id: Long
+  - sessionDate: LocalDateTime
+  - durationMinutes: Integer
+  - location: String
+  - trainingType: String
+  - focus: String
+  - notes: String
+}
+
+' Relaciones
+Team "1" -- "1" Coach : has >
+Team "1" -- "*" Player : contains >
+Team "*" -- "*" League : participates in >
+Team "1" -- "*" Match : plays (home) >
+Team "1" -- "*" Match : plays (away) >
+Team "1" -- "*" Contract : has >
+Team "1" -- "*" Training : has >
+
+Player "1" -- "*" Injury : has >
+Player "1" -- "*" Contract : has >
+Player "*" -- "*" Training : participates in >
+Player "1" -- "1" Position : plays in >
+
+Coach "1" -- "*" Training : conducts >
+
+Match "1" -- "1" Stadium : played at >
+
+' Notas
+note "A team has one coach\nand multiple players" as N1
+N1 .. Team
+
+note "A player can have multiple\ninjuries and contracts" as N2
+N2 .. Player
+
+note "A match is played between two teams\n(home and away) at a stadium" as N3
+N3 .. Match
+
+@enduml

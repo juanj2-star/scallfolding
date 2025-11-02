@@ -14,13 +14,13 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Contract {
-    private Long id;
-    private Long playerId;
-    private Long teamId;
+    private long id;
+    private Player player;
+    private Team team;
     private LocalDate startDate;
     private LocalDate endDate;
     private BigDecimal salary;
     private String contractType;
     private BigDecimal releaseClause;
-    private Boolean isActive;
+    private boolean isActive;
 }

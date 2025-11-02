@@ -14,13 +14,13 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Team {
-    private Long id;
+    private long id;
     private String name;
     private String city;
     private String country;
     private LocalDate foundedDate;
-    private String stadium;
+    private Stadium stadium;
     private String colors;
-    private String coach;
-    private List<String> players;
+    private Coach coach;
+    private List<Player> players;
 }
