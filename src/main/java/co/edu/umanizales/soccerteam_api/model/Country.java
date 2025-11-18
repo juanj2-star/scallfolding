@@ -1,25 +1,7 @@
 package co.edu.umanizales.soccerteam_api.model;
 
 public enum Country {
-    COLOMBIA("Colombia"),
-    ARGENTINA("Argentina"),
-    BRASIL("Brasil"),
-    CHILE("Chile"),
-    ECUADOR("Ecuador"),
-    PERU("Perú"),
-    URUGUAY("Uruguay"),
-    PARAGUAY("Paraguay"),
-    BOLIVIA("Bolivia"),
-    VENEZUELA("Venezuela"),
-    MEXICO("México"),
-    ESPANA("España"),
-    ESTADOS_UNIDOS("Estados Unidos"),
-    CANADA("Canadá"),
-    ALEMANIA("Alemania"),
-    FRANCIA("Francia"),
-    ITALIA("Italia"),
-    PORTUGAL("Portugal"),
-    REINO_UNIDO("Reino Unido");
+    COLOMBIA("Colombia");
 
     private final String name;
 

@@ -1,51 +1,28 @@
 package co.edu.umanizales.soccerteam_api.model;
 
 public enum City {
-    // Colombia
-    BOGOTA("Bogotá", Country.COLOMBIA),
-    MEDELLIN("Medellín", Country.COLOMBIA),
-    CALI("Cali", Country.COLOMBIA),
-    BARRANQUILLA("Barranquilla", Country.COLOMBIA),
-    
-    // Argentina
-    BUENOS_AIRES("Buenos Aires", Country.ARGENTINA),
-    CORDOBA("Córdoba", Country.ARGENTINA),
-    ROSARIO("Rosario", Country.ARGENTINA),
-    
-    // Brasil
-    SAO_PAULO("São Paulo", Country.BRASIL),
-    RIO_DE_JANEIRO("Río de Janeiro", Country.BRASIL),
-    BRASILIA("Brasilia", Country.BRASIL),
-    
-    // Chile
-    SANTIAGO("Santiago", Country.CHILE),
-    VALPARAISO("Valparaíso", Country.CHILE),
-    
-    // México
-    CIUDAD_DE_MEXICO("Ciudad de México", Country.MEXICO),
-    GUADALAJARA("Guadalajara", Country.MEXICO),
-    
-    // España
-    MADRID("Madrid", Country.ESPANA),
-    BARCELONA("Barcelona", Country.ESPANA),
-    
-    // Estados Unidos
-    NUEVA_YORK("Nueva York", Country.ESTADOS_UNIDOS),
-    LOS_ANGELES("Los Ángeles", Country.ESTADOS_UNIDOS),
-    
-    // Otros países
-    LIMA("Lima", Country.PERU),
-    QUITO("Quito", Country.ECUADOR),
-    MONTEVIDEO("Montevideo", Country.URUGUAY),
-    ASUNCION("Asunción", Country.PARAGUAY),
-    LA_PAZ("La Paz", Country.BOLIVIA),
-    CARACAS("Caracas", Country.VENEZUELA),
-    TORONTO("Toronto", Country.CANADA),
-    BERLIN("Berlín", Country.ALEMANIA),
-    PARIS("París", Country.FRANCIA),
-    ROMA("Roma", Country.ITALIA),
-    LISBOA("Lisboa", Country.PORTUGAL),
-    LONDRES("Londres", Country.REINO_UNIDO);
+    // Ciudades con equipos de la Primera A de Colombia (Liga BetPlay Dimayor 2024)
+    BOGOTA("Bogotá", Country.COLOMBIA),                    // Millonarios, Santa Fe, La Equidad
+    MEDELLIN("Medellín", Country.COLOMBIA),                // Atlético Nacional, Independiente Medellín
+    CALI("Cali", Country.COLOMBIA),                        // América de Cali, Deportivo Cali
+    BARRANQUILLA("Barranquilla", Country.COLOMBIA),        // Junior, Atlético Junior
+    BUCARAMANGA("Bucaramanga", Country.COLOMBIA),         // Atlético Bucaramanga
+    PEREIRA("Pereira", Country.COLOMBIA),                  // Deportivo Pereira
+    MANIZALES("Manizales", Country.COLOMBIA),              // Once Caldas
+    TUNJA("Tunja", Country.COLOMBIA),                     // Patriotas Boyacá
+    PASTO("Pasto", Country.COLOMBIA),                     // Deportivo Pasto
+    CUCUTA("Cúcuta", Country.COLOMBIA),                   // Cúcuta Deportivo
+    ARMENIA("Armenia", Country.COLOMBIA),                 // Deportes Quindío
+    IBAGUE("Ibagué", Country.COLOMBIA),                   // Deportes Tolima
+    NEIVA("Neiva", Country.COLOMBIA),                     // Atlético Huila
+    VILLAVICENCIO("Villavicencio", Country.COLOMBIA),     // Llaneros FC
+    CARTAGENA("Cartagena", Country.COLOMBIA),             // Real Cartagena
+    MONTERIA("Montería", Country.COLOMBIA),               // Jaguares de Córdoba
+    POPAYAN("Popayán", Country.COLOMBIA),                 // Universitario Popayán
+    SOACHA("Soacha", Country.COLOMBIA),                   // Fortaleza CEIF
+    BOGOTA_DC("Bogotá D.C.", Country.COLOMBIA),           // Otros equipos de Bogotá
+    BARRANCABERMEJA("Barrancabermeja", Country.COLOMBIA), // Alianza Petrolera
+    PALMIRA("Palmira", Country.COLOMBIA);                 // Cortuluá
 
     private final String name;
     private final Country country;
