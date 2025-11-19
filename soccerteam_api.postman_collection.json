@@ -536,6 +536,884 @@
       ]
     }
   ],
+  "item": [
+    {
+      "name": "Players",
+      "item": [
+        {
+          "name": "GET /players (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/players",
+              "host": ["{{baseUrl}}"],
+              "path": ["players"]
+            }
+          }
+        },
+        {
+          "name": "GET /players/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/players/{{playerId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["players", "{{playerId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /players",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Lionel\",\n  \"lastName\": \"Messi\",\n  \"birthDate\": \"1987-06-24\",\n  \"nationality\": \"Argentina\",\n  \"position\": { \"id\": 1, \"name\": \"Forward\", \"abbreviation\": \"FW\", \"category\": \"Attack\", \"description\": \"Attacker\" },\n  \"jerseyNumber\": 10,\n  \"height\": 170.0,\n  \"weight\": 72.0,\n  \"preferredFoot\": \"Left\",\n  \"team\": null\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/players",
+              "host": ["{{baseUrl}}"],
+              "path": ["players"]
+            }
+          }
+        },
+        {
+          "name": "PUT /players/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Lionel\",\n  \"lastName\": \"Messi\",\n  \"birthDate\": \"1987-06-24\",\n  \"nationality\": \"Argentina\",\n  \"position\": { \"id\": 1, \"name\": \"Forward\", \"abbreviation\": \"FW\", \"category\": \"Attack\", \"description\": \"Attacker\" },\n  \"jerseyNumber\": 30,\n  \"height\": 170.0,\n  \"weight\": 72.0,\n  \"preferredFoot\": \"Left\",\n  \"team\": null\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/players/{{playerId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["players", "{{playerId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /players/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/players/{{playerId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["players", "{{playerId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Coaches",
+      "item": [
+        {
+          "name": "GET /coaches (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coaches",
+              "host": ["{{baseUrl}}"],
+              "path": ["coaches"]
+            }
+          }
+        },
+        {
+          "name": "GET /coaches/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coaches/{{coachId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["coaches", "{{coachId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /coaches",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Pep\",\n  \"lastName\": \"Guardiola\",\n  \"birthDate\": \"1971-01-18\",\n  \"nationality\": \"Spain\",\n  \"licenseType\": \"UEFA Pro\",\n  \"yearsOfExperience\": 20,\n  \"team\": null,\n  \"hireDate\": \"2020-07-01\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/coaches",
+              "host": ["{{baseUrl}}"],
+              "path": ["coaches"]
+            }
+          }
+        },
+        {
+          "name": "PUT /coaches/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Pep\",\n  \"lastName\": \"Guardiola\",\n  \"birthDate\": \"1971-01-18\",\n  \"nationality\": \"Spain\",\n  \"licenseType\": \"UEFA Pro\",\n  \"yearsOfExperience\": 21,\n  \"team\": null,\n  \"hireDate\": \"2020-07-01\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/coaches/{{coachId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["coaches", "{{coachId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /coaches/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coaches/{{coachId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["coaches", "{{coachId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Teams",
+      "item": [
+        {
+          "name": "GET /teams (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/teams",
+              "host": ["{{baseUrl}}"],
+              "path": ["teams"]
+            }
+          }
+        },
+        {
+          "name": "GET /teams/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/teams/{{teamId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["teams", "{{teamId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /teams",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"FC Example\",\n  \"city\": \"Example City\",\n  \"country\": \"Exampleland\",\n  \"foundedDate\": \"1900-01-01\",\n  \"stadium\": null,\n  \"colors\": \"Red/White\",\n  \"coach\": null,\n  \"players\": []\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/teams",
+              "host": ["{{baseUrl}}"],
+              "path": ["teams"]
+            }
+          }
+        },
+        {
+          "name": "PUT /teams/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"FC Example Updated\",\n  \"city\": \"Example City\",\n  \"country\": \"Exampleland\",\n  \"foundedDate\": \"1900-01-01\",\n  \"stadium\": null,\n  \"colors\": \"Blue/White\",\n  \"coach\": null,\n  \"players\": []\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/teams/{{teamId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["teams", "{{teamId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /teams/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/teams/{{teamId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["teams", "{{teamId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Positions",
+      "item": [
+        {
+          "name": "GET /positions (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/positions",
+              "host": ["{{baseUrl}}"],
+              "path": ["positions"]
+            }
+          }
+        },
+        {
+          "name": "GET /positions/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/positions/{{positionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["positions", "{{positionId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /positions",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Forward\",\n  \"abbreviation\": \"FW\",\n  \"category\": \"Attack\",\n  \"description\": \"Attacking player\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/positions",
+              "host": ["{{baseUrl}}"],
+              "path": ["positions"]
+            }
+          }
+        },
+        {
+          "name": "PUT /positions/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Forward\",\n  \"abbreviation\": \"FW\",\n  \"category\": \"Attack\",\n  \"description\": \"Central striker\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/positions/{{positionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["positions", "{{positionId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /positions/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/positions/{{positionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["positions", "{{positionId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stadiums",
+      "item": [
+        {
+          "name": "GET /stadiums (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/stadiums",
+              "host": ["{{baseUrl}}"],
+              "path": ["stadiums"]
+            }
+          }
+        },
+        {
+          "name": "GET /stadiums/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/stadiums/{{stadiumId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["stadiums", "{{stadiumId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /stadiums",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"National Stadium\",\n  \"city\": \"Capital City\",\n  \"country\": \"Exampleland\",\n  \"capacity\": 60000,\n  \"yearBuilt\": 2000,\n  \"surfaceType\": \"Grass\",\n  \"hasRoof\": false,\n  \"teams\": []\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/stadiums",
+              "host": ["{{baseUrl}}"],
+              "path": ["stadiums"]
+            }
+          }
+        },
+        {
+          "name": "PUT /stadiums/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"National Stadium\",\n  \"city\": \"Capital City\",\n  \"country\": \"Exampleland\",\n  \"capacity\": 62000,\n  \"yearBuilt\": 2000,\n  \"surfaceType\": \"Grass\",\n  \"hasRoof\": true,\n  \"teams\": []\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/stadiums/{{stadiumId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["stadiums", "{{stadiumId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /stadiums/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/stadiums/{{stadiumId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["stadiums", "{{stadiumId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cities",
+      "item": [
+        {
+          "name": "GET /cities (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/cities",
+              "host": ["{{baseUrl}}"],
+              "path": ["cities"]
+            }
+          }
+        },
+        {
+          "name": "GET /cities/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/cities/{{cityId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["cities", "{{cityId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /cities",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Bogotá\", \"country\": \"Colombia\", \"population\": 8000000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/cities",
+              "host": ["{{baseUrl}}"],
+              "path": ["cities"]
+            }
+          }
+        },
+        {
+          "name": "PUT /cities/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Bogotá D.C.\", \"country\": \"Colombia\", \"population\": 8100000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/cities/{{cityId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["cities", "{{cityId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /cities/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/cities/{{cityId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["cities", "{{cityId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Countries",
+      "item": [
+        {
+          "name": "GET /countries (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/countries",
+              "host": ["{{baseUrl}}"],
+              "path": ["countries"]
+            }
+          }
+        },
+        {
+          "name": "GET /countries/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/countries/{{countryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["countries", "{{countryId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /countries",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Colombia\", \"code\": \"CO\", \"population\": 50000000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/countries",
+              "host": ["{{baseUrl}}"],
+              "path": ["countries"]
+            }
+          }
+        },
+        {
+          "name": "PUT /countries/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Colombia\", \"code\": \"CO\", \"population\": 51000000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/countries/{{countryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["countries", "{{countryId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /countries/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/countries/{{countryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["countries", "{{countryId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contracts",
+      "item": [
+        {
+          "name": "GET /contracts (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/contracts",
+              "host": ["{{baseUrl}}"],
+              "path": ["contracts"]
+            }
+          }
+        },
+        {
+          "name": "GET /contracts/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{contractId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["contracts", "{{contractId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /contracts",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"playerId\": 1, \"teamId\": 1, \"startDate\": \"2023-01-01\", \"endDate\": \"2025-12-31\", \"salary\": 1000000, \"releaseClause\": 5000000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/contracts",
+              "host": ["{{baseUrl}}"],
+              "path": ["contracts"]
+            }
+          }
+        },
+        {
+          "name": "PUT /contracts/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"playerId\": 1, \"teamId\": 1, \"startDate\": \"2023-01-01\", \"endDate\": \"2026-12-31\", \"salary\": 1200000, \"releaseClause\": 6000000}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{contractId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["contracts", "{{contractId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /contracts/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{contractId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["contracts", "{{contractId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Injuries",
+      "item": [
+        {
+          "name": "GET /injuries (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/injuries",
+              "host": ["{{baseUrl}}"],
+              "path": ["injuries"]
+            }
+          }
+        },
+        {
+          "name": "GET /injuries/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/injuries/{{injuryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["injuries", "{{injuryId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /injuries",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"playerId\": 1, \"type\": \"Sprained Ankle\", \"description\": \"Sprained right ankle during training\", \"injuryDate\": \"2023-05-15\", \"recoveryTimeDays\": 21, \"status\": \"Recovering\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/injuries",
+              "host": ["{{baseUrl}}"],
+              "path": ["injuries"]
+            }
+          }
+        },
+        {
+          "name": "PUT /injuries/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"playerId\": 1, \"type\": \"Sprained Ankle\", \"description\": \"Sprained right ankle during training\", \"injuryDate\": \"2023-05-15\", \"recoveryTimeDays\": 28, \"status\": \"In Treatment\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/injuries/{{injuryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["injuries", "{{injuryId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /injuries/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/injuries/{{injuryId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["injuries", "{{injuryId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Leagues",
+      "item": [
+        {
+          "name": "GET /leagues (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/leagues",
+              "host": ["{{baseUrl}}"],
+              "path": ["leagues"]
+            }
+          }
+        },
+        {
+          "name": "GET /leagues/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/leagues/{{leagueId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["leagues", "{{leagueId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /leagues",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Liga Profesional\", \"country\": \"Colombia\", \"foundedYear\": 1948, \"numberOfTeams\": 20, \"currentChampion\": \"Millonarios FC\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/leagues",
+              "host": ["{{baseUrl}}"],
+              "path": ["leagues"]
+            }
+          }
+        },
+        {
+          "name": "PUT /leagues/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\": \"Liga Profesional\", \"country\": \"Colombia\", \"foundedYear\": 1948, \"numberOfTeams\": 20, \"currentChampion\": \"Deportivo Cali\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/leagues/{{leagueId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["leagues", "{{leagueId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /leagues/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/leagues/{{leagueId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["leagues", "{{leagueId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Matches",
+      "item": [
+        {
+          "name": "GET /matches (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/matches",
+              "host": ["{{baseUrl}}"],
+              "path": ["matches"]
+            }
+          }
+        },
+        {
+          "name": "GET /matches/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/matches/{{matchId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["matches", "{{matchId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /matches",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"homeTeamId\": 1, \"awayTeamId\": 2, \"stadiumId\": 1, \"matchDate\": \"2023-06-15T20:00:00\", \"homeTeamScore\": 0, \"awayTeamScore\": 0, \"status\": \"SCHEDULED\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/matches",
+              "host": ["{{baseUrl}}"],
+              "path": ["matches"]
+            }
+          }
+        },
+        {
+          "name": "PUT /matches/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"homeTeamId\": 1, \"awayTeamId\": 2, \"stadiumId\": 1, \"matchDate\": \"2023-06-15T20:00:00\", \"homeTeamScore\": 2, \"awayTeamScore\": 1, \"status\": \"FINISHED\"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/matches/{{matchId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["matches", "{{matchId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /matches/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/matches/{{matchId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["matches", "{{matchId}}"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trainings",
+      "item": [
+        {
+          "name": "GET /trainings (all)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/trainings",
+              "host": ["{{baseUrl}}"],
+              "path": ["trainings"]
+            }
+          }
+        },
+        {
+          "name": "GET /trainings/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/trainings/{{trainingId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["trainings", "{{trainingId}}"]
+            }
+          }
+        },
+        {
+          "name": "POST /trainings",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"teamId\": 1, \"trainingDate\": \"2023-06-16T10:00:00\", \"durationMinutes\": 90, \"focusArea\": \"Tactical\", \"intensity\": \"High\", \"notes\": "Tactical session for next match"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/trainings",
+              "host": ["{{baseUrl}}"],
+              "path": ["trainings"]
+            }
+          }
+        },
+        {
+          "name": "PUT /trainings/{id}",
+          "request": {
+            "method": "PUT",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"teamId\": 1, \"trainingDate\": \"2023-06-16T10:00:00\", \"durationMinutes\": 120, \"focusArea\": \"Tactical\", \"intensity\": \"High\", \"notes\": "Tactical session for next match - Extended duration"}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/trainings/{{trainingId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["trainings", "{{trainingId}}"]
+            }
+          }
+        },
+        {
+          "name": "DELETE /trainings/{id}",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/trainings/{{trainingId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["trainings", "{{trainingId}}"]
+            }
+          }
+        }
+      ]
+    }
+  ],
   "variable": [
     {
       "key": "baseUrl",
@@ -559,6 +1437,34 @@
     },
     {
       "key": "stadiumId",
+      "value": "1"
+    },
+    {
+      "key": "cityId",
+      "value": "1"
+    },
+    {
+      "key": "countryId",
+      "value": "1"
+    },
+    {
+      "key": "contractId",
+      "value": "1"
+    },
+    {
+      "key": "injuryId",
+      "value": "1"
+    },
+    {
+      "key": "leagueId",
+      "value": "1"
+    },
+    {
+      "key": "matchId",
+      "value": "1"
+    },
+    {
+      "key": "trainingId",
       "value": "1"
     }
   ]
